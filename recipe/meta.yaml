@@ -3,7 +3,7 @@
 
 package:
   name: r-lime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 41603bded554d4adb8324bc1982e5fec582b02e9e27f9aa17c1cc28d5cd0caaa
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
